@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NUMHUNT — Guess the Number</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="game-title">NUMHUNT</div>
+      <div class="game-subtitle">Guess the number &mdash; 1 to 100</div>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num" id="tries-num">0</div>
+        <div class="stat-label">Tries</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" id="lo-num">1</div>
+        <div class="stat-label">Low</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" id="hi-num">100</div>
+        <div class="stat-label">High</div>
+      </div>
+    </div>
+
+    <div id="hint-area">
+      <div id="hint-arrow">🎯</div>
+      <div id="hint-text">Enter a number and hit GUESS</div>
+    </div>
+
+    <div class="input-row">
+      <input type="number" id="guess-input" min="1" max="100" placeholder="?" autocomplete="off" />
+      <button id="guess-btn" onclick="submitGuess()">Guess</button>
+    </div>
+
+    <button id="play-again" onclick="resetGame()">↺ &nbsp;Play Again</button>
+
+    <div id="history-section">
+      <div class="history-label">Guess history</div>
+      <div id="guess-list"></div>
+    </div>
+
+    <footer>binary search wins every time &mdash; 7 guesses max</footer>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
